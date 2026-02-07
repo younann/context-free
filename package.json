@@ -1,0 +1,62 @@
+{
+  "name": "claude-context-monitor",
+  "version": "1.0.0",
+  "description": "Context window monitor for Claude Code sessions with automatic state preservation and restart",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "bin": {
+    "context-monitor": "./dist/index.js",
+    "claude-monitored": "./dist/wrapper.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist bin",
+    "prepublishOnly": "npm run clean && npm run build",
+    "install-global": "npm run build && npm link",
+    "setup": "bash scripts/install.sh"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "agent-sdk",
+    "context-window",
+    "session-management",
+    "ai",
+    "llm",
+    "coding-assistant"
+  ],
+  "author": "Younan Nwesre",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/younann/context-free.git"
+  },
+  "bugs": {
+    "url": "https://github.com/younann/context-free/issues"
+  },
+  "homepage": "https://github.com/younann/context-free#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "hooks",
+    "scripts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
