@@ -30,7 +30,10 @@
     "llm",
     "coding-assistant"
   ],
-  "author": "Younan Nwesre",
+  "author": {
+    "name": "Younan Nwesre",
+    "url": "https://github.com/younann"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
